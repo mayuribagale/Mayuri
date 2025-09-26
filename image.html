@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Images</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-img {
+            margin: 5px;
+            border-radius: 30px;
+            box-shadow: 0 10px 120px rgba(99,102,241,0.15);
+            transition: 
+                transform 0.4s cubic-bezier(.4,2,.6,1), 
+                box-shadow 0.3s, 
+                filter 0.3s;
+            filter: grayscale(40%);
+        }
+        .gallery-img:hover {
+            transform: scale(1.08) rotate(-3deg);
+            box-shadow: 0 15px 50px rgb(8, 38, 104);
+            filter: grayscale(0%) brightness(1.1) drop-shadow(0 0 10px #f163f1);
+        }
+        .gallery-img:active {
+            transform: scale(0.97) rotate(1deg);
+            filter: blur(1px) brightness(0.9);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8);}
+            to { opacity: 1; transform: scale(1);}
+        }
+        .gallery-img {
+            animation: fadeIn 3s;
+        }
+    </style>
+</head>
+<body>
+    <h2>Image Gallery</h2>
+    <img class="gallery-img" src="images (1).jpg" alt="Sample Image 1" width="300">
+    <img class="gallery-img" src="images.jpg" alt="Sample Image 5" width="300">
+    <img class="gallery-img" src="images (3).jpg" alt="Sample Image 3" width="300">
+    <img class="gallery-img" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=400&q=80" alt="Sample Image 4" width="300">
+</body>
+</html>

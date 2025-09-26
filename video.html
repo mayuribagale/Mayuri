@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Videos</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .video-anim {
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(99,102,241,0.15);
+            transition: 
+                transform 0.4s cubic-bezier(.4,2,.6,1), 
+                box-shadow 0.3s, 
+                filter 0.3s;
+            filter: grayscale(30%);
+            animation: fadeInVideo 1s;
+            margin: 16px;
+        }
+        .video-anim:hover {
+            transform: scale(1.05) rotate(-2deg);
+            box-shadow: 0 8px 32px rgba(99,102,241,0.35);
+            filter: grayscale(0%) brightness(1.08) drop-shadow(0 0 10px #6366f1);
+        }
+        .video-anim:active {
+            transform: scale(0.97) rotate(1deg);
+            filter: blur(1px) brightness(0.9);
+        }
+        @keyframes fadeInVideo {
+            from { opacity: 0; transform: scale(0.8);}
+            to { opacity: 1; transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+    <h2>Video Gallery</h2>
+    <video class="video-anim" width="400" controls>
+        <source src="3627-wildlife-stock-video1.htm" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <video class="video-anim" width="400" controls>
+        <source src="" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</body>
+</html>

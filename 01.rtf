@@ -1,0 +1,332 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil\fcharset1 Segoe UI Symbol;}{\f2\fnil\fcharset1 Segoe UI Symbol;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\f0\fs22\lang9\par
+code:\par
+\par
+<!DOCTYPE html>\par
+<html lang="en">\par
+<head>\par
+    <meta charset="UTF-8">\par
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\par
+    <title>Styled Personal Profile</title>\par
+    <style>\par
+        * \{\par
+            margin: 0;\par
+            padding: 0;\par
+            box-sizing: border-box;\par
+        \}\par
+        \par
+        body \{\par
+            font-family: 'Arial', sans-serif;\par
+            line-height: 1.6;\par
+            color: #333;\par
+            background: linear-gradient(135deg, #667eea 0%, #b015d6 100%);\par
+            min-height: 100vh;\par
+        \}\par
+        \par
+        .container \{\par
+            max-width: 1000px;\par
+            margin: 0 auto;\par
+            background: white;\par
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);\par
+        \}\par
+        \par
+        header \{\par
+            background: linear-gradient(135deg, #667eea, #764ba2);\par
+            color: white;\par
+            text-align: center;\par
+            padding: 2rem;\par
+        \}\par
+        \par
+        header h1 \{\par
+            font-size: 2.5rem;\par
+            margin-bottom: 0.5rem;\par
+        \}\par
+        \par
+        nav ul \{\par
+            list-style: none;\par
+            display: flex;\par
+            justify-content: center;\par
+            margin-top: 1rem;\par
+        \}\par
+        \par
+        nav li \{\par
+            margin: 0 1rem;\par
+        \}\par
+        \par
+        nav a \{\par
+            color: white;\par
+            text-decoration: none;\par
+            padding: 0.5rem 1rem;\par
+            border-radius: 5px;\par
+            transition: background 0.3s;\par
+        \}\par
+        \par
+        nav a:hover \{\par
+            background: rgba(255,255,255,0.2);\par
+        \}\par
+        \par
+        main \{\par
+            padding: 2rem;\par
+        \}\par
+        \par
+        section \{\par
+            margin-bottom: 2rem;\par
+            padding: 1.5rem;\par
+            border-radius: 8px;\par
+            background: #f8f9fa;\par
+            border-left: 4px solid #667eea;\par
+        \}\par
+        \par
+        h2 \{\par
+            color: #667eea;\par
+            margin-bottom: 1rem;\par
+            font-size: 1.8rem;\par
+        \}\par
+        \par
+        h3 \{\par
+            color: #764ba2;\par
+            margin: 1rem 0 0.5rem 0;\par
+        \}\par
+        \par
+        ul, ol \{\par
+            margin-left: 2rem;\par
+        \}\par
+        \par
+        li \{\par
+            margin-bottom: 0.5rem;\par
+        \}\par
+        \par
+        table \{\par
+            width: 100%;\par
+            border-collapse: collapse;\par
+            margin-top: 1rem;\par
+            background: white;\par
+            border-radius: 8px;\par
+            overflow: hidden;\par
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\par
+        \}\par
+        \par
+        th, td \{\par
+            padding: 1rem;\par
+            text-align: left;\par
+            border-bottom: 1px solid #ddd;\par
+        \}\par
+        \par
+        th \{\par
+            background: #9f66ea;\par
+            color: white;\par
+            font-weight: bold;\par
+        \}\par
+        \par
+        tr:hover \{\par
+            background: #f5f5f5;\par
+        \}\par
+        \par
+        a \{\par
+            color: #667eea;\par
+            text-decoration: none;\par
+        \}\par
+        \par
+        a:hover \{\par
+            text-decoration: underline;\par
+        \}\par
+        \par
+        aside \{\par
+            background: #e9ecef;\par
+            padding: 1.5rem;\par
+            margin: 1rem 0;\par
+            border-radius: 8px;\par
+            border-left: 4px solid #764ba2;\par
+        \}\par
+        \par
+        footer \{\par
+            background: #343a40;\par
+            color: white;\par
+            padding: 2rem;\par
+            text-align: center;\par
+        \}\par
+        \par
+        footer h2 \{\par
+            color: white;\par
+            margin-bottom: 1rem;\par
+        \}\par
+        \par
+        footer a \{\par
+            color: #667eea;\par
+        \}\par
+        \par
+        .skills-grid \{\par
+            display: grid;\par
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));\par
+            gap: 1rem;\par
+            margin-top: 1rem;\par
+        \}\par
+        \par
+        .skill-category \{\par
+            background: white;\par
+            padding: 1rem;\par
+            border-radius: 8px;\par
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);\par
+        \}\par
+        \par
+        @media (max-width: 768px) \{\par
+            nav ul \{\par
+                flex-direction: column;\par
+            \}\par
+            \par
+            nav li \{\par
+                margin: 0.25rem 0;\par
+            \}\par
+            \par
+            .container \{\par
+                margin: 1rem;\par
+            \}\par
+            \par
+            main \{\par
+                padding: 1rem;\par
+            \}\par
+        \}\par
+    </style>\par
+</head>\par
+<body>\par
+    <div class="container">\par
+        <header>\par
+            <h1>Mayuri Bagale</h1>\par
+            <p>Creative Frontend Developer & UI Designer</p>\par
+            \par
+            <nav>\par
+                <ul>\par
+                    <li><a href="#about">About</a></li>\par
+                    <li><a href="#skills">Skills</a></li>\par
+                    <li><a href="#Interest">Interest</a></li>\par
+                    <li><a href="#education">Education</a></li>\par
+                    <li><a href="#contact">Contact</a></li>\par
+                </ul>\par
+            </nav>\par
+        </header>\par
+\par
+        <main>\par
+            <section id="about">\par
+                <h2>About Me</h2>\par
+                <p>\par
+                        I am a passionate and dedicated Computer Engineering student\par
+                        at Mumbai University, with a keen interest in web development,\par
+                        data science, and artificial intelligence. I enjoy problem-solving\par
+                        and continuously learning new technologies. My goal is to contribute\par
+                        to innovative projects and build impactful software solutions.\par
+                    </p>\par
+                </section>\par
+                  <h3>What I have Studies</h3>\par
+                <ul>\par
+                    <li>C Programming</li>\par
+                    <li>HTML</li>\par
+                    <li>JavaScript</li>\par
+                    <li>Python</li>\par
+                    <li>CSS3</li>\par
+                </ul>\par
+            </section>\par
+\par
+            <section id="skills">\par
+                <h2>Technical Skills</h2>\par
+                <div class="skills-grid">\par
+                    <div class="skill-category">\par
+                        <h3>Frontend Technologies</h3>\par
+                        <ol>\par
+                            <li>HTML5 & CSS3</li>\par
+                            <li>JavaScript (ES6+)</li>\par
+                            <li> C++</li>\par
+                            <li>java</li>\par
+                            <li>TypeScript</li>\par
+                        </ol>\par
+                        </div>\par
+                    \par
+                    <div class="skill-category">\par
+                        <h3>Design & Tools</h3>\par
+                        <ol>\par
+                            <li>Figma & Adobe XD</li>\par
+                            <li>Sass & Less</li>\par
+                            <li>Bootstrap & Tailwind</li>\par
+                            <li>Webpack & Vite</li>\par
+                            <li>Git & GitHub</li>\par
+                        </ol>\par
+                    </div>\par
+                </div>\par
+            </section>\par
+                        \par
+            <section id="education">\par
+                <h2>Education & Certifications</h2>\par
+                <table>\par
+                    <thead>\par
+                        <tr>\par
+                            <th>Degree/Certification</th>\par
+                            <th>Institution</th>\par
+                            <th>Year</th>\par
+                            <th>Grade</th>\par
+                        </tr>\par
+                    </thead>\par
+                    <tbody>\par
+                <tr>\par
+                        <tr>\par
+                            <td>Computer Science Engineering</td>\par
+                            <td>YASHVANTRAO BHOSALE INSTITUTE OF TECHNOLOGIES</td>\par
+                            <td>2024</td>\par
+                            <td>6.02</td>\par
+                        </tr>\par
+                        <tr>\par
+                            <td>HSC</td>\par
+                            <td>Pandur highschool</td>\par
+                            <td>2020-2022</td>\par
+                            <td>68%</td>\par
+                        </tr>\par
+                        <tr>\par
+                            <td>ssc</td>\par
+                            <td>Shivraj Maratha M.V.Salgon</td>\par
+                            <td>2015-2020</td>\par
+                            <td>85%</td>\par
+                        </tr>\par
+                        </tr>\par
+                    </tbody>\par
+                </table>\par
+            </section>\par
+        </main>\par
+         <section>\par
+                    <h2>Interests</h2>\par
+                    <p>\par
+                    Outside of academics, I enjoy playing chess, reading science fiction,\par
+                        and exploring new hiking trails. I'm also actively involved in\par
+                        the university's coding club.\par
+                    </p>\par
+                </section>\par
+\par
+        <aside>\par
+            <h3>Quick Info</h3>\par
+            <ul>\par
+                <li>\f1\u-10180?\u-8273?\f0  Specialization: Frontend Development</li>\par
+                <li>\f1\u-10179?\u-9011?\f0  Location: Austin, TX</li>\par
+                <li>\f1\u-10180?\u-8280?\f0  Design Tools: Figma, Adobe XD</li>\par
+                <li>\f2\u9749?\f0  Fun Fact: Coffee enthusiast</li>\par
+            </ul>\par
+        </aside>\par
+\par
+        <footer id="contact">\par
+            <h2>Let's Connect</h2>\par
+             <address>\par
+                <p>\f1\u-10179?\u-8985?\f0  <a href="mayuriBagale2006@gmail.com">mayuribagale.com</a></p>\par
+                <p>\f1\u-10179?\u-8975?\f0  <a href="tel:+919529285240">+919529285240</a></p>\par
+                <p>\f1\u-10180?\u-8432?\f0  <a href="https://mayuri" target="_blank">mayuri.dev</a></p>\par
+            </address>\par
+            \par
+            <h3>Find Me Online</h3>\par
+            <ul style="list-style: none; display: flex; justify-content: center; gap: 2rem;">\par
+                <li><a href="https://linkedin.com/in/sarahwilson" target="_blank">LinkedIn</a></li>\par
+                <li><a href="https://github.com/sarahwilson" target="_blank">GitHub</a></li>\par
+                <li><a href="https://dribbble.com/sarahwilson" target="_blank">Dribbble</a></li>\par
+                <li><a href="https://behance.net/sarahwilson" target="_blank">Behance</a></li>\par
+            </ul>\par
+        </footer>\par
+    </div>\par
+</body>\par
+</html>\par
+}
+ 

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Personal Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #b015d6 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+        
+        nav li {
+            margin: 0 1rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        main {
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin: 1rem 0 0.5rem 0;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background: #9f66ea;
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background: #f5f5f5;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        aside {
+            background: #e9ecef;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            border-left: 4px solid #764ba2;
+        }
+        
+        footer {
+            background: #343a40;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        footer h2 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        footer a {
+            color: #667eea;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .skill-category {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav li {
+                margin: 0.25rem 0;
+            }
+            
+            .container {
+                margin: 1rem;
+            }
+            
+            main {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mayuri Bagale</h1>
+            <p>Creative Frontend Developer & UI Designer</p>
+            
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#Interest">Interest</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>About Me</h2>
+                <p>
+                        I am a passionate and dedicated Computer Engineering student
+                        at Mumbai University, with a keen interest in web development,
+                        data science, and artificial intelligence. I enjoy problem-solving
+                        and continuously learning new technologies. My goal is to contribute
+                        to innovative projects and build impactful software solutions.
+                    </p>
+                </section>
+                  <h3>What I have Studies</h3>
+                <ul>
+                    <li>C Programming</li>
+                    <li>HTML</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>CSS3</li>
+                </ul>
+            </section>
+
+            <section id="skills">
+                <h2>Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Frontend Technologies</h3>
+                        <ol>
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li> C++</li>
+                            <li>java</li>
+                            <li>TypeScript</li>
+                        </ol>
+                        </div>
+                    
+                    <div class="skill-category">
+                        <h3>Design & Tools</h3>
+                        <ol>
+                            <li>Figma & Adobe XD</li>
+                            <li>Sass & Less</li>
+                            <li>Bootstrap & Tailwind</li>
+                            <li>Webpack & Vite</li>
+                            <li>Git & GitHub</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+                        
+            <section id="education">
+                <h2>Education & Certifications</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Degree/Certification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                <tr>
+                        <tr>
+                            <td>Computer Science Engineering</td>
+                            <td>YASHVANTRAO BHOSALE INSTITUTE OF TECHNOLOGIES</td>
+                            <td>2024</td>
+                            <td>6.02</td>
+                        </tr>
+                        <tr>
+                            <td>HSC</td>
+                            <td>Pandur highschool</td>
+                            <td>2020-2022</td>
+                            <td>68%</td>
+                        </tr>
+                        <tr>
+                            <td>ssc</td>
+                            <td>Shivraj Maratha M.V.Salgon</td>
+                            <td>2015-2020</td>
+                            <td>85%</td>
+                        </tr>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+         <section>
+                    <h2>Interests</h2>
+                    <p>
+                    Outside of academics, I enjoy playing chess, reading science fiction,
+                        and exploring new hiking trails. I'm also actively involved in
+                        the university's coding club.
+                    </p>
+                </section>
+
+        <aside>
+            <h3>Quick Info</h3>
+            <ul>
+                <li>🎯 Specialization: Frontend Development</li>
+                <li>📍 Location: Austin, TX</li>
+                <li>🎨 Design Tools: Figma, Adobe XD</li>
+                <li>☕ Fun Fact: Coffee enthusiast</li>
+            </ul>
+        </aside>
+
+        <footer id="contact">
+            <h2>Let's Connect</h2>
+             <address>
+                <p>📧 <a href="mayuriBagale2006@gmail.com">mayuribagale.com</a></p>
+                <p>📱 <a href="tel:+919529285240">+919529285240</a></p>
+                <p>🌐 <a href="https://mayuri" target="_blank">mayuri.dev</a></p>
+            </address>
+            
+            <h3>Find Me Online</h3>
+            <ul style="list-style: none; display: flex; justify-content: center; gap: 2rem;">
+                <li><a href="https://linkedin.com/in/sarahwilson" target="_blank">LinkedIn</a></li>
+                <li><a href="https://github.com/sarahwilson" target="_blank">GitHub</a></li>
+                <li><a href="https://dribbble.com/sarahwilson" target="_blank">Dribbble</a></li>
+                <li><a href="https://behance.net/sarahwilson" target="_blank">Behance</a></li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>
